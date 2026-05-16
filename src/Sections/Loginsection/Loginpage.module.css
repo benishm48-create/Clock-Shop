@@ -1,0 +1,56 @@
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100vh;
+  background: #eee8d6;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.modal {
+  position: relative;
+  text-align: center;
+  width: 100%;
+}
+
+.close {
+  position: absolute;
+  top: -180px;
+  right: 40px;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+.title {
+  font-size: 48px;
+  font-family: serif;
+  margin-bottom: 20px;
+}
+
+.subtitle {
+  font-size: 16px;
+  color: #333;
+  margin-bottom: 40px;
+}
+
+.btn {
+  background-color: #5c6270;
+  color: white;
+  border: none;
+  padding: 15px 60px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.btn:hover {
+  opacity: 0.9;
+}
+
+@media (max-width: 768px) {
+  .close {
+    display: none;
+  }
+}
