@@ -73,7 +73,10 @@
 
   .heroContent p {
     font-size: 18px;
-    margin-top: 16px;
+    margin-top: 30px;
+  }
+  .button{
+    margin-top: 30px;
   }
 }
 
